@@ -21,9 +21,15 @@ public:
     }
 
     int findGCD(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        int a=nums[0],b=nums[nums.size()-1] ;
-        int y = gcd(a, b);
-        return  y; 
+        int min=INT_MAX, max=INT_MIN ;
+        for(int i=0;i<nums.size();i++){
+            if(nums[i] < min){
+                min = nums[i];
+            }if(nums[i] > max){
+                max = nums[i] ;
+            }
+        }        
+        int x = gcd(min, max);
+        return  x; 
     }
 };
