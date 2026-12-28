@@ -7,7 +7,7 @@ public:
                 A.push_back(tolower(s[i])) ;
             }
         }
-        for(int x=0; x<A.size();x++){
+        for(int x=0; x<A.size()/2;x++){
             if(A[x] != A[A.size()-1-x]){
                 return false;
             }
